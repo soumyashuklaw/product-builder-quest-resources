@@ -5,7 +5,7 @@ description: Turn the current conversation context into a PRD and publish it to 
 
 This skill takes the current conversation context and codebase understanding and produces a PRD. Do NOT interview the user — just synthesize what you already know.
 
-The issue tracker and triage label vocabulary should have been provided to you — run `/setup-matt-pocock-skills` if not.
+The default output is the project issue tracker, but the user can redirect to a file in the repo (e.g. `PRD.md`). Triage labels are skipped by default; apply them only if the user provides a label vocabulary in the invocation.
 
 ## Process
 
@@ -17,7 +17,7 @@ A deep module (as opposed to a shallow module) is one which encapsulates a lot o
 
 Check with the user that these modules match their expectations. Check with the user which modules they want tests written for.
 
-3. Write the PRD using the template below, then publish it to the project issue tracker. Apply the `ready-for-agent` triage label - no need for additional triage.
+3. Write the PRD using the template below. Default destination is the project issue tracker; if the user has asked for a file (e.g. `PRD.md` at the repo root), write there instead. Skip triage labels unless the user has provided a label vocabulary.
 
 <prd-template>
 
